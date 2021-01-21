@@ -10,7 +10,9 @@
 In these uncertain times, we could all use a little help. CovidConnection connects those who need help with tasks that have become more difficult for them, with those happy to lend a helping hand.
 
 ## Authorization and Profile Page
+
 User login is supported by backend authentication. When creating an account emails are validated and passwords are hashed using BCrypt to ensure the protection of password security even if a user gained access to the user database. Each user has a profile page which can be accessed by the navbar user icon. Profile pages show all of the users accepted favors and favor requests; it is also where the user can create a new favor request.
+
 ![user-auth-gif](https://user-images.githubusercontent.com/62472030/105387522-a3476100-5be3-11eb-9474-a5b3376160fd.gif)
 
 ## Creating a Favor Request
