@@ -9,7 +9,7 @@
 ## Background and Overview
 In these uncertain times, we could all use a little help. CovidConnection connects those who need help with tasks that have become more difficult for them, with those happy to lend a helping hand.
 
-## Authorization 
+## Authorization and Profile Page
 ![user-auth-gif](https://user-images.githubusercontent.com/62472030/105387522-a3476100-5be3-11eb-9474-a5b3376160fd.gif)
 
 ## Creating a Favor Request
