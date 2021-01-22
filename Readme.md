@@ -37,7 +37,7 @@ We can log out using the right-most icon in our navbar so that we can sign into 
 
 The logic what changes a particular user can make to any particular favor is regulated mainly by which onClick property is assigned to the button at the bottom of each favor. This button element is determined by the conditional logic presented in the code snippet below.
 
-This logic starts by checking if there is any user signed in, if not, there will be no button since a sign in is required for any favor actions to be performed. From there the conditionals use logic determined by the comparing the user ID of those associated with the favor with the current user's ID, along with the current status of the favor.
+This logic starts by checking if there is any user signed in, if not, there will be no button since a sign in is required for any favor actions to be performed. From there the conditionals use logic determined by the comparing the user ID of those associated with the favor against the current user's ID, along with the current status of the favor.
 
 For example, if the favor.status is equal to "Doing", we know the favor has been accepted, and if the favor_for_user_id property is equal to the currentUser.id, we should present the option to "log favor as complete", since we only want the user who requested the favor to be able to mark the favor as being completed and no longer requiring assistance.
 
